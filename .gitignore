@@ -1,0 +1,14 @@
+.next/
+node_modules/
+*.log
+.env.local
+.env.*.local
+
+# Dev auth local data
+data/dev-profiles.json
+data/dev-applications.json
+data/dev-opportunities.json
+data/dev-resumes/
+
+# OS / editor
+.DS_Store
